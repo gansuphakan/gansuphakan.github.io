@@ -10,17 +10,25 @@ async function fetchProblems() {
 
     for (const problem of await res.json()) {
       const row = table.insertRow();
-      const name = row.insertCell();
+
+      const name = document.createElement("a");
+      name.href = problem.link;
       name.textContent = problem.name;
-      const tag = row.insertCell();
-      tag.textContent = problem.tags;
-      tag.className = "tag";
+      row.insertCell().appendChild(name);
+
+      const dt = document.createElement("details");
+      const sm = document.createElement("summary");
+      sm.textContent = "tags";
+      dt.textContent = problem.tags
+      dt.appendChild(sm);
+      dt.className = "tag";
+      row.insertCell().appendChild(dt);
+
       if (problem.solution) {
-        const solution = row.insertCell();
         const a = document.createElement("a");
         a.href = problem.solution;
         a.textContent = "Solution";
-        solution.appendChild(a);
+        row.insertCell().appendChild(a);
       }
     }
   } catch (error) {
