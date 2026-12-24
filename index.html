@@ -2,20 +2,41 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gan Suphakanpittayakul</title>
+  <style>
+    body { max-width: 40rem; margin: 0.5rem; line-height: 1.4; }
+    header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.25rem 1rem; }
+    nav { display: flex; gap: 1rem; }
+    h1 { font-size: 1.6rem; margin: 0; }
+    h2 { font-size: 1.25rem; margin: 1.25rem 0 0.5rem; }
+    table { border-collapse: collapse; }
+    td { padding: 0.15rem 1.25rem 0.15rem 0; }
+    p { margin: 0.2rem 0; }
+    .tag { color: light-dark(#666, #aaa); }
+    @media (max-width: 26rem) { td { padding-right: 0.5rem; } }
+  </style>
+  <script src="problems.js" defer></script>
 </head>
 <body>
-  <h1>Gan Suphakanpittayakul</h1>
-
-  <p>Computer Engineering Student at Chulalongkorn University</p>
-
-  <p>APIO 2026 Bronze Medalist; TOI21 Gold Medalist, 3rd place</p>
-
-  <h2>Links</h2>
-
-  <ul>
-    <li><a href="resume.html">Resume</a></li>
-    <li><a href="https://github.com/gansuphakan">GitHub</a></li>
-  </ul>
+  <header>
+    <h1>Gan Suphakanpittayakul</h1>
+    <nav>
+      <a href="https://github.com/gansuphakan">GitHub</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+  </header>
+  <main>
+  <p>
+    Computer Engineering Student at Chulalongkorn University. I do competitive programming and software engineering.
+    <br>APIO 2026 Bronze Medalist; TOI21 Gold Medalist, 3rd place
+  </p>
+  </main>
+  <h2>Code</h2>
+  <p><a href="https://github.com/gansuphakan/multifile-cph">multifile-cph</a> - A minimal fork of cph which adds support for custom compilation commands.</p>
+  <p><a href="https://github.com/gansuphakan/cb-question-bank-pdf-to-json">cb-question-bank-pdf-to-json</a> - A script to convert CB question bank PDFs to JSON format.</p>
+  <h2>Problems</h2>
+  <table id="problems">
+  </table>
 </body>
 </html>
